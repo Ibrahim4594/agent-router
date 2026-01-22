@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python router.py:*)",
+      "Bash(python cli.py:*)",
+      "Bash(python examples.py:*)",
+      "Bash(wc:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: Agent Router Framework v1.0.0\n\n- Core agent router system with intelligent routing\n- 3 built-in agents: CodeAgent, CreativeAgent, AnalysisAgent\n- Confidence scoring with multi-factor algorithm\n- Load balancing for fair agent distribution\n- Agent memory system with conversation context\n- Performance metrics tracking\n- Claude API integration for real responses\n- Interactive CLI with demo and interactive modes\n- Comprehensive examples \\(8 use cases\\)\n- Full documentation and quick start guide\n- Configuration management system\n\nFeatures:\n- Automatic query routing to specialized agents\n- Conversation history and context management\n- Real-time performance metrics\n- Fallback routing for low-confidence matches\n- Extensible agent architecture\n- Zero external dependencies \\(except Claude API\\)\n\nTotal: 912 lines of production-ready code\n\nCo-Authored-By: Claude Haiku 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
